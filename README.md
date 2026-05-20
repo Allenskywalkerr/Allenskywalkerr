@@ -1,6 +1,6 @@
 Hi, I'm Cenk Dereköylü 👋
 Translator · AI Enthusiast · Lifelong Learner
-🇹🇷 Istanbul, Turkey  |  📧 cenkmistis@gmail.com  |  🔗 LinkedIn
+🇹🇷 Istanbul, Turkey  |  📧 cenkmistis@gmail.com  | 
 
 🇬🇧 About Me
 I'm a freelance translator with nearly 10 years of experience working across academic, technical, and corporate content. I hold a degree in German Language & Literature from Sakarya University and am currently pursuing a second bachelor's in Political Science & International Relations at Istanbul University.
